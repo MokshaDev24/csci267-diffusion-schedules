@@ -1,0 +1,20 @@
+{
+  "torch": "2.9.0",
+  "python": "3.11.9",
+  "platform": "arm64",
+  "device": "cpu",
+  "threads": 1,
+  "total_seconds": 3.4992144589996315,
+  "steps": 4,
+  "updates": 800,
+  "batch": 256,
+  "learning_rate": 0.002,
+  "seed_list": [
+    101,
+    113,
+    127,
+    139,
+    151
+  ],
+  "parameters": 1282
+}
