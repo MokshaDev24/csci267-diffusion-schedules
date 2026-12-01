@@ -1,0 +1,4 @@
+# Experiment specified before the comparison
+Question: With four, eight, or sixteen denoiser evaluations, can training-covariance-based selection of a time grid reduce held-out distribution error compared with uniform angular spacing?
+Prediction: On an elongated Gaussian, spectral selection will reduce Gaussian Wasserstein-2 error, with the largest absolute gain at four steps. On a unit circle-shaped Gaussian the uniform grid should remain competitive.
+Primary endpoint: mean held-out Gaussian W2 over seeds 11, 23, 37, 53 and 71. Report between-seed sample standard deviation. Inspect per-axis spread errors as a diagnostic. The same trained denoiser and initial noise samples are paired across schedules. The independent test sample is excluded from grid selection. No external data or pretrained weights.
